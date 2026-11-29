@@ -1,0 +1,81 @@
+{
+  "views": [
+    {
+      "id": 4140,
+      "key": "facodi.archive_do_youtube_ao_facodi",
+      "arch_db": "<t t-name=\"facodi.archive_do_youtube_ao_facodi\"><t t-call=\"website.layout\"><div id=\"wrap\" class=\"oe_structure facodi-app-shell\"><article class=\"container py-5\" style=\"max-width:850px\"><p><a href=\"/noticias\" class=\"facodi-text-link\"><t t-if=\"lang.startswith('en')\">All publications</t><t t-else=\"\">Todas as publicações</t></a> · <a href=\"https://facodi.com/about\"><t t-if=\"lang.startswith('en')\">Project history</t><t t-else=\"\">História do projeto</t></a></p><header class=\"border-bottom pb-4 mb-4\"><p class=\"facodi-kicker\">FACODI · <t t-if=\"lang.startswith('en')\">2026 · reference preserved in September</t><t t-else=\"\">2026 · referência preservada em setembro</t></p><h1 class=\"display-5 fw-bold\"><t t-if=\"lang.startswith('en')\">From YouTube to FACODI: the project's origins</t><t t-else=\"\">Do YouTube à FACODI: a origem do projeto</t></h1><p class=\"lead\"><t t-if=\"lang.startswith('en')\">The origins of FACODI in organising public educational resources around everyday study habits.</t><t t-else=\"\">A origem da FACODI na organização de recursos educativos públicos a partir de uma prática de estudo.</t></p><p class=\"small text-muted\"><t t-if=\"lang.startswith('en')\">Reconstructed historical note · 29/11/2026</t><t t-else=\"\">Nota histórica reconstruída · 29/11/2026</t></p></header><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">An everyday need</t><t t-else=\"\">Uma necessidade quotidiana</t></h2><p><t t-if=\"lang.startswith('en')\">FACODI began with the use of YouTube videos and other public resources to study university subjects. The difficulty was not simply finding materials, but understanding how they fit into topics and study sequences.</t><t t-else=\"\">A história da FACODI começa com a utilização de vídeos do YouTube e outros materiais públicos para estudar disciplinas universitárias. A dificuldade não era apenas encontrar conteúdos, mas compreender a sua relação com os temas e a sequência de estudo.</t></p></section><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">From personal organisation to a campus</t><t t-else=\"\">Da organização individual ao campus</t></h2><p><t t-if=\"lang.startswith('en')\">The project began organising references around curricula and curricular units, adding context and inviting others to improve learning paths.</t><t t-else=\"\">O projeto passou a organizar referências em torno de currículos e unidades curriculares, acrescentando contexto aos recursos e permitindo que outras pessoas contribuíssem para melhorar os percursos.</t></p></section><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">Open learning</t><t t-else=\"\">Uma aprendizagem aberta</t></h2><p><t t-if=\"lang.startswith('en')\">Community resources and official education remain distinct. Sources must be credited, rights respected and learning paths presented as support for formal or independent study.</t><t t-else=\"\">A proposta mantém a distinção entre recursos comunitários e formação oficial. As fontes devem ser identificadas, os direitos respeitados e os percursos apresentados como apoio ao estudo formal ou autónomo.</t></p></section><section class=\"border-top pt-4\"><h2 class=\"h5\"><t t-if=\"lang.startswith('en')\">Sources and provenance</t><t t-else=\"\">Fontes e proveniência</t></h2><p><t t-if=\"lang.startswith('en')\">Editorial text prepared on 29 November 2026 from available historical records and references. It is not a verbatim copy of the original article.</t><t t-else=\"\">Texto editorial preparado em 29 de novembro de 2026 a partir de registos e referências históricas disponíveis. Não é uma reprodução integral do texto original.</t></p><ul><li><a href=\"https://edu-facodi.odoo.com/sobre\" target=\"_blank\" rel=\"noopener noreferrer\"><t t-if=\"lang.startswith('en')\">About FACODI</t><t t-else=\"\">Sobre a FACODI</t></a></li></ul><p class=\"small\"><t t-if=\"lang.startswith('en')\">Historical URLs (may no longer be accessible):</t><t t-else=\"\">Endereços históricos (podem já não estar acessíveis):</t></p><ul class=\"small\" style=\"overflow-wrap:anywhere\"><li>https://facodi.com/blog/our-blog-1/do-youtube-ao-facodi-3</li></ul></section></article></div></t></t>",
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "inherit_id": false
+    },
+    {
+      "id": 4141,
+      "key": "facodi.archive_monynha_softwares_e_facodi",
+      "arch_db": "<t t-name=\"facodi.archive_monynha_softwares_e_facodi\"><t t-call=\"website.layout\"><div id=\"wrap\" class=\"oe_structure facodi-app-shell\"><article class=\"container py-5\" style=\"max-width:850px\"><p><a href=\"/noticias\" class=\"facodi-text-link\"><t t-if=\"lang.startswith('en')\">All publications</t><t t-else=\"\">Todas as publicações</t></a> · <a href=\"https://facodi.com/about\"><t t-if=\"lang.startswith('en')\">Project history</t><t t-else=\"\">História do projeto</t></a></p><header class=\"border-bottom pb-4 mb-4\"><p class=\"facodi-kicker\">FACODI · 29 setembro 2026</p><h1 class=\"display-5 fw-bold\"><t t-if=\"lang.startswith('en')\">Monynha Softwares and FACODI: what connects them and what remains separate</t><t t-else=\"\">Monynha Softwares e FACODI: o que as liga — e o que continua separado</t></h1><p class=\"lead\"><t t-if=\"lang.startswith('en')\">FACODI and Monynha Softwares appear in parts of the project's technical history, but are not the same entity. FACODI is an educational and community initiative organising open resources, curricular references and contributions.</t><t t-else=\"\">A distinção entre a iniciativa educativa FACODI e o contexto tecnológico da Monynha Softwares.</t></p><p class=\"small text-muted\">Reconstrução editorial de publicação histórica · 29/11/2026</p></header><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">Two initiatives, distinct contexts</t><t t-else=\"\">Duas iniciativas, contextos distintos</t></h2><p><t t-if=\"lang.startswith('en')\">FACODI and Monynha Softwares appear in parts of the project's technical history, but are not the same entity. FACODI is an educational and community initiative organising open resources, curricular references and contributions.</t><t t-else=\"\">A FACODI e a Monynha Softwares aparecem em partes da história técnica do projeto, mas não são a mesma entidade. A FACODI é uma iniciativa educativa e comunitária que organiza recursos abertos, referências curriculares e contributos.</t></p></section><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">The technology context</t><t t-else=\"\">O contexto tecnológico</t></h2><p><t t-if=\"lang.startswith('en')\">Monynha Softwares is an identity associated with Marcelo Santos's software and technology work, within a broader range of experiments and projects. Shared technical and personal history does not establish an institutional relationship.</t><t t-else=\"\">A Monynha Softwares é uma identidade associada ao trabalho tecnológico e de software de Marcelo Santos, num universo mais amplo de experiências e projetos. A ligação técnica e pessoal não deve ser interpretada como uma relação institucional que as fontes não demonstram.</t></p></section><section class=\"mb-4\"><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">Clarity for the community</t><t t-else=\"\">Clareza para a comunidade</t></h2><p><t t-if=\"lang.startswith('en')\">FACODI's identity, mission and academic context should be presented independently. SEA-EU recognition relates to the educational project, not the commercial activity of a company.</t><t t-else=\"\">A identidade, a missão e o enquadramento académico da FACODI devem ser apresentados autonomamente. O reconhecimento no âmbito SEA-EU refere-se ao projeto educativo, não à atividade comercial de uma empresa.</t></p></section><section class=\"border-top pt-4\"><h2 class=\"h5\"><t t-if=\"lang.startswith('en')\">Sources and provenance</t><t t-else=\"\">Fontes e proveniência</t></h2><p><t t-if=\"lang.startswith('en')\">Editorial text prepared on 29 November 2026 from available historical records and references. It is not a verbatim copy of the original article.</t><t t-else=\"\">Texto editorial preparado em 29 de novembro de 2026 a partir de registos e referências históricas disponíveis. Não é uma reprodução integral do texto original.</t></p><ul><li><a href=\"https://facodi.com/about\" target=\"_blank\" rel=\"noopener noreferrer\">Projeto FACODI</a></li><li><a href=\"https://github.com/Open2Tech/facodi\" target=\"_blank\" rel=\"noopener noreferrer\">Repositório FACODI</a></li></ul><p class=\"small\"><t t-if=\"lang.startswith('en')\">Historical URLs (may no longer be accessible):</t><t t-else=\"\">Endereços históricos (podem já não estar acessíveis):</t></p><ul class=\"small\" style=\"overflow-wrap:anywhere\"><li>https://facodi.com/pt/blog/viagem-1/monynha-softwares-e-facodi-o-que-as-liga-e-o-que-continua-separado-2</li></ul></section></article></div></t></t>",
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "inherit_id": false
+    },
+    {
+      "id": 4143,
+      "key": "facodi.archive_indice",
+      "arch_db": "<t t-name=\"facodi.archive_indice\"><t t-call=\"website.layout\"><div id=\"wrap\" class=\"oe_structure facodi-app-shell\"><section class=\"container py-5\"><p class=\"facodi-kicker\">FACODI · <t t-if=\"lang.startswith('en')\">Editorial archive</t><t t-else=\"\">Arquivo editorial</t></p><h1 class=\"display-5 fw-bold\"><t t-if=\"lang.startswith('en')\">Stories from an open campus.</t><t t-else=\"\">Histórias de um campus aberto.</t></h1><p class=\"lead\"><t t-if=\"lang.startswith('en')\">Documented milestones, recovered publications and project updates.</t><t t-else=\"\">Marcos documentados, publicações recuperadas e notas de evolução do projeto.</t></p><div class=\"row g-3 mt-4\"><div class=\"col-md-6 col-lg-4\"><article class=\"facodi-stat-card h-100\"><p class=\"facodi-kicker\">2026</p><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">A student-led project with European reach</t><t t-else=\"\">Um projeto de estudantes com horizonte europeu</t></h2><p>A seleção da FACODI para os SEA-EU Student-Led Projects 2026 e o enquadramento do projeto de aprendizagem aberta.</p><a class=\"facodi-text-link\" href=\"/noticias/sea-eu-student-led-projects-2026\"><t t-if=\"lang.startswith('en')\">Read article</t><t t-else=\"\">Ler publicação</t> <i class=\"fa fa-arrow-right\" aria-hidden=\"true\"/></a></article></div><div class=\"col-md-6 col-lg-4\"><article class=\"facodi-stat-card h-100\"><p class=\"facodi-kicker\">16 setembro 2026 · publicações originais de 17 e 23 setembro</p><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">From YouTube to open education: FACODI presented in Gdańsk</t><t t-else=\"\">Do YouTube à educação aberta: a FACODI apresentada em Gdańsk</t></h2><p>A apresentação da FACODI no painel Student-Led Projects da 3.ª Being SEA-EU Conference, na Universidade de Gdańsk.</p><a class=\"facodi-text-link\" href=\"/noticias/facodi-apresentada-em-gdansk\"><t t-if=\"lang.startswith('en')\">Read article</t><t t-else=\"\">Ler publicação</t> <i class=\"fa fa-arrow-right\" aria-hidden=\"true\"/></a></article></div><div class=\"col-md-6 col-lg-4\"><article class=\"facodi-stat-card h-100\"><p class=\"facodi-kicker\">2026 · referência preservada em setembro</p><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">From YouTube to FACODI: the project's origins</t><t t-else=\"\">Do YouTube à FACODI: a origem do projeto</t></h2><p>A origem da FACODI na organização de recursos educativos públicos a partir de uma prática de estudo.</p><a class=\"facodi-text-link\" href=\"/noticias/do-youtube-ao-facodi\"><t t-if=\"lang.startswith('en')\">Read article</t><t t-else=\"\">Ler publicação</t> <i class=\"fa fa-arrow-right\" aria-hidden=\"true\"/></a></article></div><div class=\"col-md-6 col-lg-4\"><article class=\"facodi-stat-card h-100\"><p class=\"facodi-kicker\">29 setembro 2026</p><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">Monynha Softwares and FACODI: what connects them and what remains separate</t><t t-else=\"\">Monynha Softwares e FACODI: o que as liga — e o que continua separado</t></h2><p>A distinção entre a iniciativa educativa FACODI e o contexto tecnológico da Monynha Softwares.</p><a class=\"facodi-text-link\" href=\"/noticias/monynha-softwares-e-facodi\"><t t-if=\"lang.startswith('en')\">Read article</t><t t-else=\"\">Ler publicação</t> <i class=\"fa fa-arrow-right\" aria-hidden=\"true\"/></a></article></div><div class=\"col-md-6 col-lg-4\"><article class=\"facodi-stat-card h-100\"><p class=\"facodi-kicker\">Novembro 2026</p><h2 class=\"h4\"><t t-if=\"lang.startswith('en')\">More context, fewer lost tabs</t><t t-else=\"\">Mais contexto, menos separadores perdidos</t></h2><p>A evolução do catálogo aberto da FACODI, com recursos, contexto curricular e revisão editorial.</p><a class=\"facodi-text-link\" href=\"/noticias/catalogo-aberto-novembro-2026\"><t t-if=\"lang.startswith('en')\">Read article</t><t t-else=\"\">Ler publicação</t> <i class=\"fa fa-arrow-right\" aria-hidden=\"true\"/></a></article></div></div></section></div></t></t>",
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "inherit_id": false
+    }
+  ],
+  "pages": [
+    {
+      "id": 18,
+      "url": "/noticias/do-youtube-ao-facodi",
+      "view_id": [
+        4140,
+        "Do YouTube à FACODI: a origem do projeto"
+      ],
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "is_published": true,
+      "website_meta_title": "Do YouTube à FACODI: a origem do projeto | FACODI",
+      "website_meta_description": false
+    },
+    {
+      "id": 19,
+      "url": "/noticias/monynha-softwares-e-facodi",
+      "view_id": [
+        4141,
+        "Monynha Softwares e FACODI: o que as liga — e o que continua separado"
+      ],
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "is_published": true,
+      "website_meta_title": "Monynha Softwares e FACODI: o que as liga — e o que continua separado | FACODI",
+      "website_meta_description": false
+    },
+    {
+      "id": 21,
+      "url": "/noticias",
+      "view_id": [
+        4143,
+        "Notícias FACODI"
+      ],
+      "website_id": [
+        2,
+        "FACODI"
+      ],
+      "is_published": true,
+      "website_meta_title": "Notícias FACODI | FACODI",
+      "website_meta_description": false
+    }
+  ]
+}
